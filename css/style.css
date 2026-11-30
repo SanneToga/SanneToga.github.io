@@ -181,10 +181,6 @@ cite {
   -ms-filter: "alpha(opacity=70)";
 }
 
-.作品の作者 {
-    font-size: 14px;
-}
-
 .作品の背景 {
     opacity: 0.5; 
     filter: blur(0.5px);
@@ -218,5 +214,9 @@ cite {
     main {
         padding: 0px 40px;
         margin-top: 30px;
+    }
+
+    .works-grid {
+        grid-template-columns: 1fr;
     }
 }
